@@ -16,7 +16,7 @@ A command-line tool to count and analyze colors in PDF files. It rasterizes each
 Requires Python 3.10+.
 
 ```bash
-pip install -e .
+pip install color-counter
 ```
 
 For development (includes pytest):
